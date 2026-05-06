@@ -161,5 +161,5 @@ SELECT * FROM usuarios WHERE idade > 20
 
 ---
 
-
-Só me diz 👍
+🤔 Frase aleatória
+"O tambor faz muito barulho mas é vazio por dentro." Barão de Itararé
